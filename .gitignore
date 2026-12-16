@@ -1,0 +1,18 @@
+# Compiled executables
+*.out
+*.exe
+*.o
+*.a
+*.so
+
+# Debug files
+*.dSYM/
+*.gdb_history
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Temporary files
+*.swp
+*.tmp
